@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Backend",
+    "\\Backend\\Controllers",
+    "\\Backend\\Data",
+    "\\Backend\\Models",
+    "\\Backend\\Services",
+    "\\Frontend",
+    "\\Frontend\\src"
+  ],
+  "SelectedNode": "\\Backend\\Models\\DTOs.cs",
+  "PreviewInSolutionExplorer": false
+}
